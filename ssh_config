@@ -1,0 +1,6 @@
+Host cpanel
+    HostName premium319.web-hosting.com
+    Port 21098
+    User benjamincardenas
+    IdentityFile ~/.ssh/id_rsa
+    StrictHostKeyChecking no
